@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mjss",
+  "version": "${version}",
+  "name": "Mumbo's Shulker Storage",
+  "description": "Shulker box tabs on the inventory screen. Slot a shulker box into a tab, hover it to preview the contents, and click it to swap its 27 slots with your main inventory.",
+  "authors": [
+    "Andrewwwwwwwwwwwwwww"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.andrewwwwwwwwwwwwwww.mjss.Mjss"
+    ],
+    "client": [
+      "io.github.andrewwwwwwwwwwwwwww.mjss.client.MjssClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.169.4",
+    "minecraft": "~26.4"
+  },
+  "mixins": [
+    "mjss.mixins.json"
+  ]
+}

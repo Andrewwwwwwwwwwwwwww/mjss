@@ -1,0 +1,10 @@
+.gradle/
+build/
+.idea/
+*.iml
+out/
+run/
+.fabric/
+local/
+.DS_Store
+Thumbs.db

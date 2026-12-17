@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.andrewwwwwwwwwwwwwww.mjss.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "InventoryMixin"
+  ],
+  "client": [
+    "client.AbstractContainerScreenAccessor",
+    "client.InventoryScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
