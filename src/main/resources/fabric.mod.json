@@ -17,6 +17,12 @@
       "io.github.andrewwwwwwwwwwwwwww.mjss.client.MjssClient"
     ]
   },
+  "icon": "assets/mjss/icon.png",
+  "contact": {
+    "homepage": "https://github.com/Andrewwwwwwwwwwwwwww/mjss",
+    "sources": "https://github.com/Andrewwwwwwwwwwwwwww/mjss",
+    "issues": "https://github.com/Andrewwwwwwwwwwwwwww/mjss/issues"
+  },
   "depends": {
     "fabricloader": ">=0.20.1",
     "fabric-api": ">=0.169.4",
